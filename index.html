@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Harshuuu 💖</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Caveat:wght@700&display=swap" rel="stylesheet">
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+    }
+
+    body{
+      background:#fff7fa;
+      overflow-x:hidden;
+    }
+
+    section{
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      flex-direction:column;
+      padding:30px 20px;
+      position:relative;
+      text-align:center;
+    }
+
+    .card{
+      background:white;
+      width:100%;
+      max-width:850px;
+      border-radius:35px;
+      padding:40px 30px;
+      box-shadow:0 10px 35px rgba(0,0,0,0.08);
+      position:relative;
+    }
+
+    h1{
+      font-size:3.3rem;
+      color:#ff4f87;
+      margin-bottom:15px;
+    }
+
+    h2{
+      font-size:2.4rem;
+      color:#ff4f87;
+      margin-bottom:15px;
+    }
+
+    p{
+      color:#666;
+      line-height:1.8;
+      font-size:1.08rem;
+    }
+
+    .main-img{
+      width:260px;
+      height:260px;
+      object-fit:cover;
+      border-radius:25px;
+      margin:25px 0;
+      box-shadow:0 10px 25px rgba(0,0,0,0.12);
+      transition:0.4s;
+    }
+
+    .main-img:hover{
+      transform:rotate(-2deg) scale(1.03);
+    }
+
+    .btn{
+      display:inline-block;
+      margin-top:25px;
+      background:#ff4f87;
+      color:white;
+      text-decoration:none;
+      padding:14px 35px;
+      border-radius:50px;
+      font-weight:600;
+      transition:0.3s;
+      border:none;
+      cursor:pointer;
+    }
+
+    .btn:hover{
+      transform:scale(1.08);
+    }
+
+    .cat{
+      width:230px;
+      margin:20px 0;
+      border-radius:20px;
+    }
+
+    .btn-area{
+      position:relative;
+      width:320px;
+      height:130px;
+      margin:auto;
+      margin-top:20px;
+    }
+
+    .yes-btn{
+      position:absolute;
+      left:20px;
+      top:20px;
+    }
+
+    .no-btn{
+      position:absolute;
+      right:20px;
+      top:20px;
+      background:#222;
+    }
+
+    .paper{
+      background:#fffdf7;
+      border:3px dashed #ffc4d6;
+      padding:30px;
+      border-radius:25px;
+      margin-top:25px;
+    }
+
+    .letter{
+      font-family:'Caveat',cursive;
+      font-size:2rem;
+      color:#444;
+      line-height:1.8;
+      white-space:pre-line;
+    }
+
+    .floating span{
+      position:absolute;
+      bottom:-50px;
+      animation:float 10s linear infinite;
+      color:#ff8db3;
+      font-size:22px;
+    }
+
+    @keyframes float{
+
+      0%{
+        transform:translateY(0) rotate(0deg);
+        opacity:0;
+      }
+
+      10%{
+        opacity:1;
+      }
+
+      100%{
+        transform:translateY(-120vh) rotate(360deg);
+        opacity:0;
+      }
+
+    }
+
+    .small{
+      margin-top:10px;
+      color:#999;
+      font-size:0.95rem;
+    }
+
+    .loading{
+      display:none;
+    }
+
+    .final-page{
+      display:none;
+    }
+
+    .emoji{
+      font-size:1.3rem;
+    }
+
+    @media(max-width:768px){
+
+      h1{
+        font-size:2.3rem;
+      }
+
+      h2{
+        font-size:2rem;
+      }
+
+      .main-img{
+        width:220px;
+        height:220px;
+      }
+
+      .letter{
+        font-size:1.5rem;
+      }
+
+      .btn-area{
+        width:280px;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+<div class="floating"></div>
+
+<!-- PAGE 1 -->
+
+<section>
+
+  <div class="card">
+
+    <div class="emoji">🎀 🥰😘😍😜🫠🫣😙 🎀</div>
+
+    <h1>Happiest Birthday Beautiful 💌🫂</h1>
+
+    <p>
+      Today is  dedicated to the cutest human 😌😘
+    </p>
+
+    <!-- REPLACE THIS PHOTO -->
+    <img
+      class="main-img"
+      src="harshinipic.jpeg">
+
+    <p class="small">
+      I made a tiny surprise for youuu bangaram 🥺
+    </p>
+
+    <button class="btn" onclick="openPage2()">
+  Open It 🎁
+</button>
+
+  </div>
+
+</section>
+
+<!-- PAGE 2 -->
+
+<!-- PAGE 2 -->
+
+<section id="page2" style="display:none;">
+
+  <div class="card">
+
+    <h2>Birthday Girl 😼🎂</h2>
+
+    <p>
+      I'm sorry papa , I cant celebrate ur birthday physically there <br>
+      SOOOOoo this is for uh Harshuma💕 <br>
+      cut this!!!
+    </p>
+
+    <img
+  class="cat"
+  src="brdaycake.jpeg"> 
+  <p>Will you give me a party or nottt?</p>
+
+    <div class="btn-area">
+
+      <button class="btn yes-btn" onclick="showLoading()">
+        Okayyy 💖
+      </button>
+
+      <button class="btn no-btn" id="runBtn">
+        No 😾
+      </button>
+
+    </div>
+
+
+  </div>
+
+</section>
+<!-- PAGE 3 -->
+
+<section class="loading" id="loadingPage">
+
+  <div class="card">
+
+    <h2>your birthday gift will reach you soon , sorry for the delay 😭💖</h2>
+
+    <img
+      class="cat"
+      src="harshimouni2.jpeg"
+    >
+
+    <p>
+      Love you my little KRISHNA 🫂😘🧿
+    </p>
+    <p>A small letter to this birthday gurll !!!</p>
+
+  </div>
+
+</section>
+
+<!-- PAGE 4 -->
+
+<section class="final-page" id="finalPage">
+
+  <div class="card">
+
+    <!-- REPLACE THIS PHOTO -->
+    <img
+      class="main-img"
+      src="harshimounipic.jpeg"
+    >
+
+    <div class="paper">
+
+      <h2>Dear bangaram 💕</h2>
+
+      <p class="letter" id="typed"></p>
+
+    </div>
+    <button class="btn" onclick="goBack()">
+  Come Back 😼
+</button>
+
+  </div>
+
+</section>
+
+<script>
+
+const noBtn = document.getElementById("runBtn");
+
+noBtn.addEventListener("mouseover",()=>{
+
+  const randomX = Math.floor(Math.random() * 180) - 90;
+  const randomY = Math.floor(Math.random() * 80);
+
+  noBtn.style.transform = `translate(${randomX}px, ${randomY}px)`;
+
+});
+function openPage2(){
+
+  // HIDE PAGE 1
+  document.querySelector("section").style.display = "none";
+
+  // SHOW PAGE 2
+  document.getElementById("page2").style.display = "flex";
+
+  // OPEN LIKE NEW PAGE
+  window.scrollTo({
+    top:0,
+    behavior:"smooth"
+  });
+
+}
+function showLoading(){
+
+  document.getElementById("loadingPage").style.display="flex";
+
+  document.getElementById("loadingPage").scrollIntoView({
+    behavior:"smooth"
+  });
+
+  setTimeout(()=>{
+
+    document.getElementById("finalPage").style.display="flex";
+
+    document.getElementById("finalPage").scrollIntoView({
+      behavior:"smooth"
+    });
+
+    typeText();
+
+  },7000);
+
+}
+
+const text = `
+From being just cocadets to friends,dance partners,someone close to heart 😭💖
+Thank you for always being there for me 🫂
+I hope this birthday brings you happiness,
+beautiful memories,and endless smiles🌸
+keep smiling,
+keep shining,
+and keep being the adorable person you are 🥺💖
+sorry ma Iam not there to celebrate but there for you always ,
+whenever you are with me,I always wanted you to be as how you want to be!
+Be like u,Be Strong! stay safe and take care
+Always lots of love and hugs to uh bangaram 
+ Iam always ready to hug and listen to ur problems,happiness, anger ... whatever u want to share 
+we will meet soon until then just wait for ur birthday gift 😜
+Once again...
+Happiest Birthday MYGIRLLL✨🫂💗
+
+`;
+
+let i = 0;
+
+function typeText(){
+
+  const target = document.getElementById("typed");
+
+  function typing(){
+
+    if(i < text.length){
+
+      target.innerHTML += text.charAt(i);
+
+      i++;
+
+      setTimeout(typing,35);
+
+    }
+
+  }
+
+  typing();
+
+}
+
+const floating = document.querySelector(".floating");
+
+function createHeart(){
+
+  const heart = document.createElement("span");
+
+  heart.innerHTML = "💖";
+
+  heart.style.left = Math.random() * 100 + "vw";
+
+  heart.style.fontSize = Math.random() * 20 + 15 + "px";
+
+  heart.style.animationDuration = Math.random() * 5 + 5 + "s";
+
+  floating.appendChild(heart);
+
+  setTimeout(()=>{
+    heart.remove();
+  },10000);
+
+}
+
+setInterval(createHeart,300);
+function goBack(){
+
+  window.location.href = "#page2";
+
+}
+
+</script>
+
+</body>
+</html>
